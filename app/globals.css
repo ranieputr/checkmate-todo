@@ -217,31 +217,6 @@ li em { color: #7b5e57; margin-left: 6px; font-style: italic; }
   flex-shrink: 0;                /* biar tidak mengecil */
 }
 
-/* --- Contact Form lebih ringkas --- */
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin: 20px auto;
-  max-width: 480px;  /* lebih kecil dari 500px */
-}
-
-/* =========================
-   📮 Contact Form Styling
-   ========================= */
-.contact-form input {
-  height: 32px !important;     /* paksa lebih ramping */
-  flex: none !important;       /* jangan melebar */
-  font-size: 0.9rem;
-  padding: 4px 8px;            /* lebih kecil */
-}
-
-.contact-form textarea {
-  min-height: 80px !important; /* lebih pendek */
-  font-size: 0.9rem;
-  padding: 6px 8px;
-}
-
 /* --- About blockquote --- */
 section blockquote {
   margin: 20px 0;
@@ -259,7 +234,6 @@ section blockquote {
   form { flex-direction: column; }
   .header nav { flex-direction: column; gap: 10px; }
   main, section { margin: 16px; padding: 20px; }
-  .contact-form { max-width: 100%; }
 }
 
 /* === Form Tambah Buku === */
